@@ -1,0 +1,4 @@
+# 記録データは公開しない
+*.csv
+node_modules/
+.DS_Store
